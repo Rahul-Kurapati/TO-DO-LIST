@@ -1,0 +1,74 @@
+.sb {
+    background-color: #f0f0f0;
+    padding: 10px;
+    width: 300px;
+    height: 100vh;
+    display: flex;
+}
+
+.img-thumbnail {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.row {
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tdl1 {
+    justify-content: center;
+    display: flex;
+    align-items: flex-start;
+}
+
+.content {
+    min-height: calc(100vh - 70px);
+    /* navbar height */
+    display: flex;
+    margin-top: 0;
+    justify-content: left;
+    align-items: flex-start;
+}
+
+.tdl {
+    display: flex;
+    flex-direction: column;
+    /* Stack children vertically */
+    align-items: center;
+    /* Center horizontally */
+    justify-content: flex-start;
+    flex-grow: 1;
+    gap: 20px;
+    /* Space between sections */
+    padding: 20px;
+}
+
+.task-section {
+    width: 80%;
+    /* Match width or use standard width */
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    flex: 1;
+    /* Equal partition for available space if height is constrained, implies sharing space */
+    min-height: 200px;
+    /* Basic height for visibility */
+}
+
+/* Optional different aesthetic for today vs upcoming if desired, but sticking to clean default */
+.today-tasks {
+    border-left: 5px solid #007bff;
+}
+
+.upcoming-tasks {
+    border-left: 5px solid #28a745;
+}
